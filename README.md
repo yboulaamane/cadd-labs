@@ -1,83 +1,85 @@
 # cadd-labs
 
-Jupyter notebooks for cheminformatics, machine learning for drug discovery, structure-based
-design and molecular dynamics, all in the repository root. The tutorial notebooks run in
-[Google Colab](https://colab.research.google.com/) with nothing to install: each installs
-what it needs, downloads its own data and explains every step. The research notebooks, such as
-chem-atlas and scaffold-safari, read prepared tables from a local `data/` folder; see
-[Data](#data).
+Jupyter notebooks for cheminformatics, machine learning for drug discovery, structure-based design
+and molecular dynamics. All 24 notebooks sit in the repository root and open in
+[Google Colab](https://colab.research.google.com/) with nothing to install beforehand: each one
+installs what it needs and downloads its own public data.
 
-## Notebooks
+## Suggested learning order
 
-### Cheminformatics and chemical space
+Start at the top. The last column points to the more advanced notebook that builds on each tutorial.
 
-| Notebook | What it does | Runtime |
+### Beginner
+
+| Step | Notebook | Then go deeper with |
 | --- | --- | --- |
-| [Tanimoto similarity](Tanimoto_similarity.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/Tanimoto_similarity.ipynb) | Morgan fingerprints and Tanimoto similarity, for one pair and as a similarity matrix | CPU |
-| [Chemical space with PCA and t-SNE](t-SNE_visualizing_chemical_space.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/t-SNE_visualizing_chemical_space.ipynb) | Projects MAO-B actives and inactives from ChEMBL onto two dimensions | CPU |
-| [chem-atlas](chem-atlas.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/chem-atlas.ipynb) | Chemical space mapping with fingerprints, descriptors, PCA, t-SNE, UMAP, k-means, Butina clustering and property radars | CPU |
+| 1 | [NumPy and TensorFlow basics](numpy_tf.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/numpy_tf.ipynb) | [Neural network with TensorFlow](NN_tf.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/NN_tf.ipynb) |
+| 2 | [Neural network with Keras](NN_keras.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/NN_keras.ipynb) | [CNN on CIFAR-10](CNN.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/CNN.ipynb) |
+| 3 | [ROC curve with the visualization API](plot_roc_curve_visualization_api.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/plot_roc_curve_visualization_api.ipynb) | [scaffold-safari](scaffold-safari.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/scaffold-safari.ipynb) |
+| 4 | [Tanimoto similarity](Tanimoto_similarity.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/Tanimoto_similarity.ipynb) | [chem-atlas](chem-atlas.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/chem-atlas.ipynb) |
+| 5 | [Chemical space with PCA and t-SNE](t-SNE_visualizing_chemical_space.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/t-SNE_visualizing_chemical_space.ipynb) | [chem-atlas](chem-atlas.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/chem-atlas.ipynb) |
+| 6 | [Drug-likeness and ADMET](admet_druglikeness.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/admet_druglikeness.ipynb) | |
 
-### Structure-based design and ADMET
+### Intermediate
 
-| Notebook | What it does | Runtime |
+| Step | Notebook | Then go deeper with |
 | --- | --- | --- |
-| [Molecular docking with AutoDock Vina](docking_autodock_vina.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/docking_autodock_vina.ipynb) | Docks inhibitors into MAO-B (PDB 2V5Z), with a redocking RMSD check and a score table | CPU |
-| [Protein-ligand interactions](protein_ligand_interactions.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/protein_ligand_interactions.ipynb) | Interaction fingerprint of the MAO-B site with ProLIF, as a table, 2D diagram and 3D view | CPU |
-| [Pharmacophore modeling](pharmacophore_modeling.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/pharmacophore_modeling.ipynb) | Features of a known inhibitor, then 2D and 3D pharmacophore screening with enrichment | CPU |
-| [Drug-likeness and ADMET](admet_druglikeness.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/admet_druglikeness.ipynb) | Lipinski/Veber rules, PAINS/Brenk alerts and ADMET-AI predictions | CPU |
-| [dock-and-tell](dock-and-tell.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/dock-and-tell.ipynb) | Docking score heatmaps, engine comparison, pose RMSD, PLIP interactions and benchmarks (saved outputs, private data) | CPU |
+| 7 | [1D CNN on fingerprints](cnn_fingerprints_vs.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/cnn_fingerprints_vs.ipynb) | [bit-vs-pixel](bit-vs-pixel.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/bit-vs-pixel.ipynb) |
+| 8 | [2D CNN on structure images](cnn_images_vs.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/cnn_images_vs.ipynb) | [bit-vs-pixel](bit-vs-pixel.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/bit-vs-pixel.ipynb) |
+| 9 | [Pharmacophore modeling](pharmacophore_modeling.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/pharmacophore_modeling.ipynb) | [scaffold-safari](scaffold-safari.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/scaffold-safari.ipynb) |
+| 10 | [Molecular docking with AutoDock Vina](docking_autodock_vina.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/docking_autodock_vina.ipynb) | [dock-and-tell](dock-and-tell.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/dock-and-tell.ipynb) |
+| 11 | [Protein-ligand interactions](protein_ligand_interactions.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/protein_ligand_interactions.ipynb) | [dock-and-tell](dock-and-tell.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/dock-and-tell.ipynb) |
+| 12 | [Protein MD with GROMACS](MD-simulation-Gromacs.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/MD-simulation-Gromacs.ipynb) | [trajectory-tales](trajectory-tales.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/trajectory-tales.ipynb) |
 
-### Machine learning for activity prediction
+### Advanced
 
-| Notebook | What it does | Runtime |
+| Step | Notebook | Builds on |
 | --- | --- | --- |
-| [1D CNN on fingerprints](cnn_fingerprints_vs.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/cnn_fingerprints_vs.ipynb) | Classifies MAO-B actives and inactives from Morgan fingerprints, against a random forest baseline | CPU |
-| [2D CNN on structure images](cnn_images_vs.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/cnn_images_vs.ipynb) | The same task from 2D drawings of the structures | CPU or GPU |
-| [scaffold-safari](scaffold-safari.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/scaffold-safari.ipynb) | Multi-target classification across 6 targets on random vs Bemis–Murcko scaffold splits, with baselines, bootstrap 95% CIs, calibration and split conformal prediction | CPU |
-| [potency-oracle](potency-oracle.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/potency-oracle.ipynb) | Leakage-free pIC50/pMIC regression with repeated 5×5 CV, Q²F1–F3, CCC, y-randomization, Williams and kNN applicability domains, and approved-drug screening | CPU |
-| [boost-and-seek](boost-and-seek.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/boost-and-seek.ipynb) | Optuna-tuned XGBoost, LightGBM and CatBoost on random and scaffold splits, applicability-domain validation and library screening | CPU |
-| [bit-vs-pixel](bit-vs-pixel.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/bit-vs-pixel.ipynb) | 1D CNN (Morgan) vs 2D CNN (structure images) vs an RF-ECFP4 baseline on random and scaffold splits | CPU or GPU |
-| [shap-sleuth](shap-sleuth.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/shap-sleuth.ipynb) | TreeSHAP, LIME and ranked per-atom attributions on scaffold-split random forest models | CPU |
-| [graph-gang](graph-gang.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/graph-gang.ipynb) | Multi-task GCN, CheMeleon fine-tuning and NNConv on protein–ligand graphs (saved outputs, private data) | CPU or GPU |
+| 13 | [chem-atlas](chem-atlas.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/chem-atlas.ipynb) | Tanimoto similarity, PCA and t-SNE |
+| 14 | [scaffold-safari](scaffold-safari.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/scaffold-safari.ipynb) | ROC curves, the CNN screening notebooks |
+| 15 | [potency-oracle](potency-oracle.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/potency-oracle.ipynb) | scaffold-safari |
+| 16 | [boost-and-seek](boost-and-seek.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/boost-and-seek.ipynb) | potency-oracle |
+| 17 | [bit-vs-pixel](bit-vs-pixel.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/bit-vs-pixel.ipynb) | 1D and 2D CNN screening notebooks |
+| 18 | [shap-sleuth](shap-sleuth.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/shap-sleuth.ipynb) | scaffold-safari |
+| 19 | [graph-gang](graph-gang.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/graph-gang.ipynb) | bit-vs-pixel |
+| 20 | [dock-and-tell](dock-and-tell.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/dock-and-tell.ipynb) | Docking, protein-ligand interactions |
+| 21 | [conformer-zoo](conformer-zoo.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/conformer-zoo.ipynb) | Docking |
+| 22 | [trajectory-tales](trajectory-tales.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/trajectory-tales.ipynb) | GROMACS MD |
 
-### Molecular dynamics and conformers
+## What each notebook covers
 
-| Notebook | What it does | Runtime |
-| --- | --- | --- |
-| [Protein MD with GROMACS](MD-simulation-Gromacs.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/MD-simulation-Gromacs.ipynb) | Lysozyme in water, from the crystal structure to a 1 ns trajectory, its RMSD and radius of gyration | GPU |
-| [trajectory-tales](trajectory-tales.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/trajectory-tales.ipynb) | MD trajectory analysis: RMSD, RMSF, Rg, SASA, H-bonds, PCA and free-energy landscapes, GaMD, MM/PBSA and contacts (saved outputs, private data) | CPU |
-| [conformer-zoo](conformer-zoo.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/conformer-zoo.ipynb) | CYP3A4 conformer space: Zernike and ReOmokage descriptors, embeddings, clustering, medoids, RDF descriptors and site of metabolism (saved outputs, private data) | CPU |
+| Notebook | What it does |
+| --- | --- |
+| [numpy_tf](numpy_tf.ipynb) | NumPy arrays, broadcasting, matrix multiplication, and TensorFlow tensors |
+| [NN_tf](NN_tf.ipynb) | A dense network on MNIST with an explicit `tf.GradientTape` training loop |
+| [NN_keras](NN_keras.ipynb) | A dense network on MNIST with the Keras functional API, validation split and dropout |
+| [CNN](CNN.ipynb) | A 2D convolutional network on CIFAR-10 images |
+| [plot_roc_curve_visualization_api](plot_roc_curve_visualization_api.ipynb) | ROC curves and AUC with scikit-learn, and why ROC-AUC can mislead in virtual screening |
+| [Tanimoto_similarity](Tanimoto_similarity.ipynb) | Morgan fingerprints and Tanimoto similarity, for one pair and as a matrix |
+| [t-SNE_visualizing_chemical_space](t-SNE_visualizing_chemical_space.ipynb) | PCA and t-SNE maps of MAO-B actives and inactives from ChEMBL |
+| [admet_druglikeness](admet_druglikeness.ipynb) | Lipinski and Veber rules, PAINS and Brenk alerts, ADMET-AI predictions |
+| [cnn_fingerprints_vs](cnn_fingerprints_vs.ipynb) | 1D CNN on Morgan fingerprints for MAO-B, against a random forest baseline |
+| [cnn_images_vs](cnn_images_vs.ipynb) | 2D CNN on drawings of MAO-B structures, against a random forest baseline |
+| [pharmacophore_modeling](pharmacophore_modeling.ipynb) | 2D pharmacophore fingerprint and 3D overlay screening of MAO-B compounds |
+| [docking_autodock_vina](docking_autodock_vina.ipynb) | Docking into MAO-B (PDB 2V5Z) with a redocking RMSD check |
+| [protein_ligand_interactions](protein_ligand_interactions.ipynb) | Interaction fingerprint of safinamide in MAO-B with ProLIF |
+| [MD-simulation-Gromacs](MD-simulation-Gromacs.ipynb) | Lysozyme in water, from the crystal structure to RMSD and radius of gyration |
+| [chem-atlas](chem-atlas.ipynb) | Fingerprints, descriptors, PCA, t-SNE, clustering and property profiles across datasets |
+| [scaffold-safari](scaffold-safari.ipynb) | Random vs scaffold splits, baselines, calibration and conformal prediction |
+| [potency-oracle](potency-oracle.ipynb) | Leak-free pIC50 regression, y-randomization and applicability domains |
+| [boost-and-seek](boost-and-seek.ipynb) | Optuna-tuned gradient boosting, Williams plots and applicability-domain checks |
+| [bit-vs-pixel](bit-vs-pixel.ipynb) | 1D CNN, 2D CNN and random forest compared on random and scaffold splits |
+| [shap-sleuth](shap-sleuth.ipynb) | SHAP and LIME explanations, with atom-level maps of fingerprint contributions |
+| [graph-gang](graph-gang.ipynb) | Multi-task graph convolutional network on Tox21 nuclear-receptor assays |
+| [dock-and-tell](dock-and-tell.ipynb) | Pose RMSD, contact recovery and scoring-function ranking on public PDB complexes |
+| [conformer-zoo](conformer-zoo.ipynb) | Clustering of public CYP3A4 crystal conformations and medoid selection |
+| [trajectory-tales](trajectory-tales.ipynb) | RMSD, RMSF, radius of gyration, contact maps and essential dynamics |
 
-For protein-ligand MD of your own system, see [GMXFlow](https://github.com/yboulaamane/GMXFlow).
+## Quick mode
 
-### General machine learning
-
-| Notebook | What it does | Runtime |
-| --- | --- | --- |
-| [NumPy and TensorFlow basics](numpy_tf.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/numpy_tf.ipynb) | NumPy arrays and basic TensorFlow operations | CPU |
-| [Neural network with TensorFlow](NN_tf.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/NN_tf.ipynb) | A dense network on MNIST digits, written with low-level TensorFlow | CPU |
-| [Neural network with Keras](NN_keras.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/NN_keras.ipynb) | A dense network on MNIST digits, written with the Keras functional API | CPU |
-| [CNN on CIFAR-10](CNN.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/CNN.ipynb) | A convolutional network that classifies CIFAR-10 images | CPU or GPU |
-| [ROC curve with the visualization API](plot_roc_curve_visualization_api.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/plot_roc_curve_visualization_api.ipynb) | scikit-learn example comparing ROC curves of classifiers on the wine dataset | CPU |
-
-## Data
-
-- **MAO-B tutorials** (t-SNE, the two CNNs and the pharmacophore screen) download IC50 and Ki
-  values for human monoamine oxidase B ([CHEMBL2039](https://www.ebi.ac.uk/chembl/explore/target/CHEMBL2039))
-  from ChEMBL. The docking and interaction notebooks download the MAO-B structure
-  [2V5Z](https://www.rcsb.org/structure/2V5Z), and the GROMACS notebook downloads
-  [1AKI](https://www.rcsb.org/structure/1AKI).
-- **Public-data research notebooks** (chem-atlas, scaffold-safari, potency-oracle,
-  boost-and-seek, bit-vs-pixel, shap-sleuth) read prepared tables from a local `data/` folder
-  (git-ignored). They come from ChEMBL 37, [B3DB](https://github.com/theochem/B3DB),
-  MoleculeNet (BBBP, BACE) and [COCONUT](https://coconut.naturalproducts.net/), retrieved on
-  15 December 2026; each notebook lists its sources and label rules. They write tables and
-  figures to `results/` (git-ignored).
-- **Private-data notebooks** (graph-gang, conformer-zoo, trajectory-tales, dock-and-tell) need
-  project data that is not in the repository. They keep their captioned saved outputs, and
-  read inputs from `data/` when rerun.
-
-ChEMBL data is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+Most notebooks define `QUICK_MODE = True` near the top. It keeps a run short enough for a class
+(smaller subsets, fewer epochs or trials). Set it to `False` for the full run. In the MAO-B
+tutorials that download from ChEMBL, quick mode stops after the first 2,000 activity records.
 
 ## Running locally
 
@@ -87,19 +89,18 @@ jupyter lab
 ```
 
 [`requirements.txt`](requirements.txt) lists the Python packages used across the notebooks.
-The Colab notebooks also install what they need in their first cells. For the GROMACS
-notebook: `conda install -c conda-forge gromacs`.
+The GROMACS notebook also needs GROMACS itself: `conda install -c conda-forge gromacs`.
+
+## Data
+
+- **ChEMBL**: MAO-B (target [CHEMBL2039](https://www.ebi.ac.uk/chembl/explore/target/CHEMBL2039)) activity data in the t-SNE, CNN and pharmacophore tutorials. ChEMBL data is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- **MoleculeNet** (BBBP, BACE, ESOL, Tox21, ClinTox) and **B3DB**: the advanced notebooks download these public benchmarks directly.
+- **RCSB PDB**: structures [2V5Z](https://www.rcsb.org/structure/2V5Z) (MAO-B), [1AKI](https://www.rcsb.org/structure/1AKI) (lysozyme), [1HSG](https://www.rcsb.org/structure/1HSG) (HIV-1 protease), the CYP3A4 crystal structures and the ubiquitin ensemble 2K39.
+- **Built-in datasets**: MNIST and CIFAR-10 (Keras), Wine (scikit-learn).
 
 ## Credits
 
-* The PCA and t-SNE notebook is adapted from Pat Walters'
-  [visualizing chemical space notebook](https://github.com/PatWalters/workshop/blob/master/predictive_models/2_visualizing_chemical_space.ipynb).
-* The docking notebook uses [AutoDock Vina](https://vina.scripps.edu/) and
-  [Meeko](https://github.com/forlilab/Meeko); the interaction notebook uses
-  [ProLIF](https://prolif.readthedocs.io/); the ADMET notebook uses
-  [ADMET-AI](https://github.com/swansonk14/admet_ai).
-* The GROMACS notebook follows Justin Lemkul's
-  [lysozyme in water tutorial](http://www.mdtutorials.com/gmx/lysozyme/index.html).
-* The ROC notebook is the scikit-learn documentation example
-  [ROC Curve with Visualization API](https://scikit-learn.org/stable/auto_examples/miscellaneous/plot_roc_curve_visualization_api.html)
-  (BSD 3-Clause, copyright the scikit-learn developers).
+- The PCA and t-SNE notebook is adapted from Pat Walters' [visualizing chemical space notebook](https://github.com/PatWalters/workshop/blob/master/predictive_models/2_visualizing_chemical_space.ipynb).
+- The docking notebook uses [AutoDock Vina](https://vina.scripps.edu/) and [Meeko](https://github.com/forlilab/Meeko); the interaction notebook uses [ProLIF](https://prolif.readthedocs.io/); the ADMET notebook uses [ADMET-AI](https://github.com/swansonk14/admet_ai).
+- The GROMACS notebook follows Justin Lemkul's [lysozyme in water tutorial](http://www.mdtutorials.com/gmx/lysozyme/index.html). For protein-ligand MD of your own system, see [GMXFlow](https://github.com/yboulaamane/GMXFlow).
+- The ROC notebook is adapted from the scikit-learn example [ROC Curve with Visualization API](https://scikit-learn.org/stable/auto_examples/miscellaneous/plot_roc_curve_visualization_api.html) (BSD 3-Clause, copyright the scikit-learn developers).
