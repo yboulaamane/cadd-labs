@@ -1,0 +1,32 @@
+# Core
+numpy
+pandas
+scipy
+matplotlib
+scikit-learn
+rdkit
+
+# Regression and boosting
+lightgbm
+xgboost
+catboost
+optuna
+
+# Deep learning and graphs
+tensorflow
+torch
+torch-geometric
+chemprop
+
+# Explainability
+shap
+lime
+
+# Embeddings, clustering, MD
+umap-learn
+hdbscan
+mdtraj
+
+# Notebooks
+jupyterlab
+nbformat

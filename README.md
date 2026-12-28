@@ -24,6 +24,24 @@ on computer-aided drug design; the table gives the matching module for each note
 
 For protein-ligand MD of your own system, see [GMXFlow](https://github.com/yboulaamane/GMXFlow).
 
+## Research notebooks
+
+Ten concise, research-oriented notebooks sit under [`research/`](research/README.md). Six public-data ML notebooks have been executed end-to-end on ChEMBL 37, B3DB, MoleculeNet, and COCONUT data with scaffold-split validation, baselines, and applicability domains; four private-data notebooks retain their captioned saved outputs. See [`research/README.md`](research/README.md) for data provenance, metrics, and methodological notes.
+
+| Notebook | Theme | Learn CADD module | Status |
+| --- | --- | --- | --- |
+| [chem-atlas](research/chem-atlas.ipynb) | Mapping the neighbourhood (PCA, t-SNE, UMAP, k-means, Butina, radar) | 5. Cheminformatics & Molecular Representations | Executed (public) |
+| [scaffold-safari](research/scaffold-safari.ipynb) | Multi-target classification, random vs scaffold splits, bootstrap CIs, calibration & split conformal | 9. QSAR Modeling & AI Interpretation | Executed (public) |
+| [potency-oracle](research/potency-oracle.ipynb) | Leakage-free pIC50/pMIC regression, 5×5 CV, Q²F1–F3, CCC, y-randomization, Williams & kNN AD | 9. QSAR Modeling & AI Interpretation | Executed (public) |
+| [boost-and-seek](research/boost-and-seek.ipynb) | Optuna-tuned XGBoost/LightGBM/CatBoost, Tanimoto & Mahalanobis AD validation, library screening | 9. QSAR Modeling & AI Interpretation | Executed (public) |
+| [bit-vs-pixel](research/bit-vs-pixel.ipynb) | 1D-CNN (Morgan) vs 2D-CNN (structure images) vs RF-ECFP4 baseline on random & scaffold splits | 9. QSAR Modeling & AI Interpretation | Executed (public) |
+| [graph-gang](research/graph-gang.ipynb) | Multi-task GCN, CheMeleon fine-tuning, NNConv on protein–ligand graphs | 9. QSAR Modeling & AI Interpretation | Saved outputs (private data) |
+| [shap-sleuth](research/shap-sleuth.ipynb) | TreeSHAP, LIME, and ranked per-atom attribution on scaffold-split RF models | 9. QSAR Modeling & AI Interpretation | Executed (public) |
+| [conformer-zoo](research/conformer-zoo.ipynb) | CYP3A4 conformer space: Zernike/ReOmokage descriptors, medoids, RDF, site of metabolism | 10. MD & Free Energy Methods | Saved outputs (private data) |
+| [trajectory-tales](research/trajectory-tales.ipynb) | MD trajectory analysis: RMSD, RMSF, Rg, SASA, H-bonds, PCA/FEL, GaMD, MM/PBSA, contacts | 10. MD & Free Energy Methods | Saved outputs (private data) |
+| [dock-and-tell](research/dock-and-tell.ipynb) | Docking score heatmaps, engine comparison, pose RMSD, PLIP interactions, benchmarks | 6. Molecular Docking <br> 8. Virtual Screening Strategies | Saved outputs (private data) |
+
+
 ## Data
 
 The MAO-B machine-learning notebooks (t-SNE, the two CNNs and the pharmacophore screen)

@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/
+results/
+catboost_info/
+*.zip
+.DS_Store
