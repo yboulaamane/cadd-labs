@@ -3,14 +3,17 @@ numpy
 pandas
 scipy
 matplotlib
+seaborn
 scikit-learn
 rdkit
+requests
 
 # Regression and boosting
 lightgbm
 xgboost
 catboost
 optuna
+imbalanced-learn
 
 # Deep learning and graphs
 tensorflow
@@ -27,6 +30,16 @@ umap-learn
 hdbscan
 mdtraj
 
+# Docking, interactions, ADMET
+meeko
+openbabel-wheel
+py3Dmol
+prolif
+admet-ai
+
 # Notebooks
 jupyterlab
 nbformat
+
+# The GROMACS notebook also needs GROMACS itself:
+#   conda install -c conda-forge gromacs
