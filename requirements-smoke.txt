@@ -1,0 +1,10 @@
+# Lightweight offline teaching notebooks, verified on Linux / Python 3.12.
+# Install separately from the heavy research and GPU-specific packages.
+numpy==2.3.5
+pandas==2.2.3
+matplotlib==3.10.8
+scipy==1.17.0
+scikit-learn==1.8.0
+rdkit==2026.9.3
+nbformat==5.11.1
+ipython==9.19.1

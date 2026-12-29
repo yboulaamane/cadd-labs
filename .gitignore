@@ -9,3 +9,14 @@ results/
 catboost_info/
 *.zip
 .DS_Store
+
+# Generated benchmark/tutorial outputs and potentially private scientific artifacts
+curated_outputs/
+insilicobench_runs/
+*.xtc
+*.trr
+*.dcd
+*.ckpt
+*.pth
+*.pt
+

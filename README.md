@@ -1,9 +1,10 @@
 # cadd-labs
 
 Jupyter notebooks for cheminformatics, machine learning for drug discovery, structure-based
-design and molecular dynamics, all in the repository root. The tutorial notebooks run in
-[Google Colab](https://colab.research.google.com/) with nothing to install: each installs
-what it needs, downloads its own data and explains every step. The research notebooks, such as
+design and molecular dynamics, all in the repository root. The teaching notebooks can be opened in
+[Google Colab](https://colab.research.google.com/); their setup cells install required packages and the
+public examples document their inputs. Most of the new examples can also run entirely offline once
+packages are installed. The research notebooks, such as
 chem-atlas and scaffold-safari, read prepared tables from a local `data/` folder; see
 [Data](#data).
 
@@ -60,6 +61,30 @@ For protein-ligand MD of your own system, see [GMXFlow](https://github.com/yboul
 | [CNN on CIFAR-10](CNN.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/CNN.ipynb) | A convolutional network that classifies CIFAR-10 images | CPU or GPU |
 | [ROC curve with the visualization API](plot_roc_curve_visualization_api.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/plot_roc_curve_visualization_api.ipynb) | scikit-learn example comparing ROC curves of classifiers on the wine dataset | CPU |
 
+## Extended CADD workflows and the benchmark
+
+These notebooks complement the original research collection. The seven offline teaching examples
+write tables and figures under `results/`. Some default examples are synthetic; their purpose is
+method validation and instruction, not a biological prediction or a production simulation.
+
+| Notebook | Workflow | Default runtime |
+| --- | --- | --- |
+| [InSilicoBench](insilicobench.ipynb) | Pinned benchmark: redocking, contacts, replica RMSD, solubility, hERG and mitochondrial toxicity, DeLong and applicability domain, PK, ChEMBL, local 2D/3D similarity; CSV/PDF/ZIP export | Linux x86-64 / Colab CPU, public downloads |
+| [Molecular data and similarity](molecular_data_similarity.ipynb) | Import or demo compound lists, standardization audit, radius-2 vs radius-3 Morgan similarity | CPU, offline demo |
+| [QSAR and model validation](qsar_model_validation.ipynb) | ESOL or user endpoint CSV, random vs scaffold folds, descriptor/fingerprint regressors | CPU, public download or local CSV |
+| [Docking and simulation review](docking_simulation_review.ipynb) | Saved public redocking example, replica RMSD diagnostics, optional CSV input | CPU, offline demo |
+| [Structure prediction and confidence](structure_prediction.ipynb) | FASTA/Boltz input, pLDDT/PAE import, separate AlphaFold/ColabFold, Boltz-2 and BioEmu2 instructions | CPU review; external GPU prediction |
+| [Compound retrieval and formats](public_compound_data.ipynb) | Optional public PubChem CIDs, parent standardization, descriptor audit, SDF round-trip | CPU, offline demo |
+| [Constrained molecular design](molecular_generation.ipynb) | Reaction-rule enumeration, property objectives, diversity selection and SDF export | CPU, offline demo |
+| [Reaction informatics](reaction_informatics.ipynb) | Mapped reaction SMARTS/SMILES graph audit, formed/broken bonds and template disconnection hypotheses | CPU, offline demo |
+| [Active learning](active_learning.ipynb) | Equal-budget random vs forest-disagreement acquisition with a fixed scaffold holdout (synthetic labels) | CPU, offline demo |
+| [Free-energy methods](free_energy_methods.ipynb) | FEP, TI and umbrella sampling/WHAM with a synthetic analytic reference | CPU, offline demo |
+| [Trajectory diagnostics](trajectory_diagnostics.ipynb) | DCCM, RMSF, contact occupancy and optional real-trajectory DSSP | CPU, synthetic demo or local trajectory |
+
+To open a notebook in Colab, use `https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/<notebook>.ipynb`.
+GPU predictors, real simulation inputs and the private research datasets require their own authorized
+environments and inputs. **See [MIGRATION.md](MIGRATION.md) before retiring any older notebook copies.**
+
 ## Data
 
 - **MAO-B tutorials** (t-SNE, the two CNNs and the pharmacophore screen) download IC50 and Ki
@@ -81,10 +106,24 @@ ChEMBL data is licensed under [CC BY-SA 3.0](https://creativecommons.org/license
 
 ## Running locally
 
+For the lightweight, offline teaching notebooks, use a separate Python 3.12 environment:
+
 ```bash
-pip install -r requirements.txt
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-smoke.txt
+python -m pip install jupyterlab
 jupyter lab
 ```
+
+The offline smoke suite validates the 11 added notebooks and executes the nine offline defaults plus the local-CSV QSAR fixture. It does not rerun InSilicoBench, the six historical public-data research notebooks, the GPU models or the private-data notebooks:
+
+```bash
+python tests/smoke_test.py
+python scripts/data_inventory.py  # local-only checksums; no upload
+```
+
+For research notebook dependencies, consult `requirements.txt` and the notebook setup cells. Install heavy MD, GPU and docking packages in their own compatible environments rather than forcing everything into one Python environment.
 
 [`requirements.txt`](requirements.txt) lists the Python packages used across the notebooks.
 The Colab notebooks also install what they need in their first cells. For the GROMACS
@@ -103,3 +142,4 @@ notebook: `conda install -c conda-forge gromacs`.
 * The ROC notebook is the scikit-learn documentation example
   [ROC Curve with Visualization API](https://scikit-learn.org/stable/auto_examples/miscellaneous/plot_roc_curve_visualization_api.html)
   (BSD 3-Clause, copyright the scikit-learn developers).
+
