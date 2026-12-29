@@ -1,19 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="208" viewBox="0 0 720 208" role="img" aria-labelledby="title desc">
-  <title id="title">CADD Labs</title>
-  <desc id="desc">An open molecular ring cradling a small ligand, beside the CADD Labs wordmark.</desc>
-  <rect x="2" y="2" width="716" height="204" rx="26" fill="#122638" stroke="#294559" stroke-width="2"/>
-  <g transform="translate(39 34)">
-    <!-- An open hexagonal pocket and a three-atom ligand. -->
-    <path d="M108 28 72 7 20 37 20 99 72 129 108 108"
-          fill="none" stroke="#64DCC4" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M68 68 111 44 142 62 142 96"
-          fill="none" stroke="#F0F6F7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="68" cy="68" r="13" fill="#F4BE72" stroke="#122638" stroke-width="4"/>
-    <circle cx="111" cy="44" r="10" fill="#F0F6F7" stroke="#122638" stroke-width="3"/>
-    <circle cx="142" cy="96" r="11" fill="#64DCC4" stroke="#122638" stroke-width="3"/>
-  </g>
-  <g font-family="Manrope, sans-serif">
-    <text x="231" y="135" font-weight="800" font-size="91" letter-spacing="-5.5" fill="#F0F6F7">CADD</text>
-    <text x="494" y="135" font-weight="650" font-size="81" letter-spacing="-4" fill="#64DCC4">Labs</text>
-  </g>
-</svg>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="720" height="160" viewBox="0 0 720 160" role="img" aria-label="CADD Labs">
+<defs>
+ <linearGradient id="alloy" x2=".28" y2="1">
+ <stop stop-color="#fff"/><stop offset=".32" stop-color="#e6e9ef"/><stop offset=".69" stop-color="#c1c6ce"/><stop offset="1" stop-color="#eef0f4"/>
+ </linearGradient>
+ <linearGradient id="edge" x2=".2" y2="1"><stop stop-color="#c7cbd0"/><stop offset=".42" stop-color="#979da5"/><stop offset="1" stop-color="#7f8792"/></linearGradient>
+ <linearGradient id="graphite" x2=".4" y2="1"><stop stop-color="#545b67"/><stop offset="1" stop-color="#12161d"/></linearGradient>
+ <radialGradient id="blue" cx=".35" cy=".2" r=".8"><stop stop-color="#86daff"/><stop offset=".5" stop-color="#228cff"/><stop offset="1" stop-color="#0057ce"/></radialGradient>
+ <path id="tile" d="M80 5C109 5 129 5 142 18S155 51 155 80 155 129 142 142 109 155 80 155 31 155 18 142 5 109 5 80 5 31 18 18 51 5 80 5Z"/>
+ <g id="mark">
+ <path d="M101 43Q78 29 56 43A43 43 0 0 0 56 117Q78 131 101 117" fill="none" stroke="url(#graphite)" stroke-width="15" stroke-linecap="round"/>
+ <path d="M78 80 115 62 126 94" stroke="#313945" stroke-width="6" fill="none"/>
+ <circle cx="115" cy="62" r="9" fill="url(#graphite)"/><circle cx="126" cy="94" r="7" fill="url(#graphite)"/>
+ <circle cx="78" cy="80" r="14" fill="url(#blue)"/>
+ </g>
+</defs>
+<use xlink:href="#tile" fill="url(#alloy)" stroke="url(#edge)" stroke-width="2"/>
+<use xlink:href="#tile" transform="translate(2 2) scale(.975)" fill="none" stroke="white" opacity=".8" stroke-width="1.7"/>
+<use xlink:href="#mark"/>
+<g font-family="Inter, sans-serif" font-size="102" letter-spacing="-5">
+<text x="192" y="117" font-weight="600" fill="#1b1d21">CADD</text>
+<text x="485" y="117" font-weight="400" fill="#585c64">Labs</text>
+</g></svg>
