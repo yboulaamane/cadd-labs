@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
-    <img src="assets/logo.png" alt="CADD Labs" width="248">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yboulaamane/cadd-labs/9511d2ca7745654a14df4026a0d1ab6d5b817468/assets/logo-dark.png">
+    <img src="https://raw.githubusercontent.com/yboulaamane/cadd-labs/9511d2ca7745654a14df4026a0d1ab6d5b817468/assets/logo.png" alt="CADD Labs" width="248">
   </picture>
 </p>
 
