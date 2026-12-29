@@ -1,6 +1,4 @@
-<img src="assets/logo.svg" alt="CADD Labs molecular logo" width="76" align="right">
-
-# CADD Labs
+<h1><img src="assets/logo.png" alt="CADD Labs" width="300"></h1>
 
 Hands-on Jupyter notebooks for computer-aided drug design (CADD): cheminformatics, machine learning, molecular modeling and simulation.
 

@@ -1,12 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="logo-title logo-desc">
-  <title id="logo-title">CADD Labs</title>
-  <desc id="logo-desc">A geometric molecular ring with two connected atoms.</desc>
-  <rect x="4" y="4" width="88" height="88" rx="20" fill="#163746"/>
-  <g fill="none" stroke="#90E2CE" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M36 22 58 35 58 61 36 74 14 61 14 35Z"/>
-    <path d="M36 30 49 38 M49 58 36 66 M22 40 22 56" stroke-width="2.75"/>
-    <path d="M58 35 76 25 M58 61 76 71"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="208" viewBox="0 0 720 208" role="img" aria-labelledby="title desc">
+  <title id="title">CADD Labs</title>
+  <desc id="desc">An open molecular ring cradling a small ligand, beside the CADD Labs wordmark.</desc>
+  <rect x="2" y="2" width="716" height="204" rx="26" fill="#122638" stroke="#294559" stroke-width="2"/>
+  <g transform="translate(39 34)">
+    <!-- An open hexagonal pocket and a three-atom ligand. -->
+    <path d="M108 28 72 7 20 37 20 99 72 129 108 108"
+          fill="none" stroke="#64DCC4" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M68 68 111 44 142 62 142 96"
+          fill="none" stroke="#F0F6F7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="68" cy="68" r="13" fill="#F4BE72" stroke="#122638" stroke-width="4"/>
+    <circle cx="111" cy="44" r="10" fill="#F0F6F7" stroke="#122638" stroke-width="3"/>
+    <circle cx="142" cy="96" r="11" fill="#64DCC4" stroke="#122638" stroke-width="3"/>
   </g>
-  <circle cx="76" cy="25" r="6" fill="#F8C578"/>
-  <circle cx="76" cy="71" r="6" fill="#90E2CE"/>
+  <g font-family="Manrope, sans-serif">
+    <text x="231" y="135" font-weight="800" font-size="91" letter-spacing="-5.5" fill="#F0F6F7">CADD</text>
+    <text x="494" y="135" font-weight="650" font-size="81" letter-spacing="-4" fill="#64DCC4">Labs</text>
+  </g>
 </svg>
