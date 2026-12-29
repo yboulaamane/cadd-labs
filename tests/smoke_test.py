@@ -17,7 +17,7 @@ NOTEBOOKS = (
     "free_energy_methods.ipynb", "trajectory_diagnostics.ipynb",
     "molecular_data_similarity.ipynb", "docking_simulation_review.ipynb",
 )
-ARCHIVED = ("qsar_model_validation.ipynb", "insilicobench.ipynb")
+ARCHIVED = ("qsar_model_validation.ipynb",)
 
 
 def compile_notebook(path):

@@ -61,7 +61,7 @@ For protein-ligand MD of your own system, see [GMXFlow](https://github.com/yboul
 | [CNN on CIFAR-10](CNN.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/CNN.ipynb) | A convolutional network that classifies CIFAR-10 images | CPU or GPU |
 | [ROC curve with the visualization API](plot_roc_curve_visualization_api.ipynb) <br> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yboulaamane/cadd-labs/blob/main/plot_roc_curve_visualization_api.ipynb) | scikit-learn example comparing ROC curves of classifiers on the wine dataset | CPU |
 
-## Extended CADD workflows and the benchmark
+## Extended CADD workflows
 
 These notebooks complement the original research collection. The seven offline teaching examples
 write tables and figures under `results/`. Some default examples are synthetic; their purpose is
@@ -69,7 +69,6 @@ method validation and instruction, not a biological prediction or a production s
 
 | Notebook | Workflow | Default runtime |
 | --- | --- | --- |
-| [InSilicoBench](insilicobench.ipynb) | Pinned benchmark: redocking, contacts, replica RMSD, solubility, hERG and mitochondrial toxicity, DeLong and applicability domain, PK, ChEMBL, local 2D/3D similarity; CSV/PDF/ZIP export | Linux x86-64 / Colab CPU, public downloads |
 | [Molecular data and similarity](molecular_data_similarity.ipynb) | Import or demo compound lists, standardization audit, radius-2 vs radius-3 Morgan similarity | CPU, offline demo |
 | [QSAR and model validation](qsar_model_validation.ipynb) | ESOL or user endpoint CSV, random vs scaffold folds, descriptor/fingerprint regressors | CPU, public download or local CSV |
 | [Docking and simulation review](docking_simulation_review.ipynb) | Saved public redocking example, replica RMSD diagnostics, optional CSV input | CPU, offline demo |
@@ -116,7 +115,7 @@ python -m pip install jupyterlab
 jupyter lab
 ```
 
-The offline smoke suite validates the 11 added notebooks and executes the nine offline defaults plus the local-CSV QSAR fixture. It does not rerun InSilicoBench, the six historical public-data research notebooks, the GPU models or the private-data notebooks:
+The offline smoke suite validates the 10 added notebooks and executes the nine offline defaults plus the local-CSV QSAR fixture. It does not rerun the six historical public-data research notebooks, the GPU models or the private-data notebooks:
 
 ```bash
 python tests/smoke_test.py
