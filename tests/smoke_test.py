@@ -1,7 +1,6 @@
 """Run offline teaching notebook code cells in isolated working directories.
 
-Heavy GPU/external-data notebooks are intentionally excluded: see README and
-MIGRATION.md for their data and runtime contracts.
+See the README and individual notebooks for GPU and external data requirements.
 """
 import argparse
 import os

@@ -1,25 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="184" viewBox="0 0 720 184" aria-label="CADD Labs">
-<defs>
-<linearGradient id="back" x2="0.8" y2="0.5"><stop stop-color="#404955"/><stop offset=".54" stop-color="#abb4bf"/><stop offset="1" stop-color="#46515e"/></linearGradient>
-<linearGradient id="front" x1="0" y1="0" x2=".95" y2=".25"><stop stop-color="#75808c"/><stop offset=".26" stop-color="#dce1e6"/><stop offset=".49" stop-color="#fafafa"/><stop offset=".73" stop-color="#c5ccd3"/><stop offset="1" stop-color="#727e8b"/></linearGradient>
-<radialGradient id="carbon" cx=".32" cy=".24" r=".8"><stop stop-color="#8af5eb"/><stop offset=".52" stop-color="#00b6b2"/><stop offset="1" stop-color="#006b75"/></radialGradient>
-<radialGradient id="nitrogen" cx=".32" cy=".24" r=".8"><stop stop-color="#87bdff"/><stop offset=".53" stop-color="#2265f4"/><stop offset="1" stop-color="#123aa3"/></radialGradient>
-</defs>
-<g stroke="#697581" stroke-width="1.5" stroke-linejoin="round">
-<path fill="url(#back)" d="M37 67C12 56 50 12 95 11L107 32C74 33 49 58 49 82Z"/>
-<path fill="url(#back)" d="M77 81C102 103 37 121 44 143L18 121C11 102 78 86 55 65Z"/>
-<path fill="url(#front)" d="M33 40C15 68 96 62 81 94L61 115C73 83 -7 88 16 55Z"/>
-<path fill="url(#front)" d="M19 113C8 146 99 161 136 125L127 117 174 114 155 157 148 147C104 190 6 164 14 126Z"/>
-</g>
-<g stroke="#009c9f" stroke-width="8" fill="none" stroke-linejoin="round">
-<path d="M99 62 124 48 149 62 149 91 124 105 99 91Z M149 62 173 48 173 23 M173 48 194 60"/>
-<path d="M109 68 124 59 M139 69V84 M124 94 109 85" stroke-width="4" stroke-linecap="round"/>
-</g>
-<g fill="url(#carbon)">
-<circle cx="99" cy="62" r="9"/><circle cx="124" cy="48" r="9"/><circle cx="149" cy="62" r="9"/><circle cx="149" cy="91" r="9"/><circle cx="124" cy="105" r="9"/><circle cx="99" cy="91" r="9"/><circle cx="173" cy="48" r="8"/>
-</g>
-<g fill="url(#nitrogen)"><circle cx="173" cy="23" r="11"/><circle cx="194" cy="60" r="11"/></g>
-<g font-family="Inter,sans-serif" font-size="96" letter-spacing="-4">
-<text x="231" y="126" font-weight="700" fill="#142d3e">CADD</text>
-<text x="507" y="126" font-weight="500" fill="#007e85">Labs</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="144" viewBox="0 0 640 144" role="img" aria-label="CADD Labs">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M92 26A54 54 0 1 0 92 118" stroke="#1b2b3c" stroke-width="13"/>
+    <path d="M64 72 112 44M64 72 112 100" stroke="#008582" stroke-width="8"/>
+  </g>
+  <g fill="#008582">
+    <circle cx="64" cy="72" r="13"/>
+    <circle cx="112" cy="44" r="10"/>
+    <circle cx="112" cy="100" r="10"/>
+  </g>
+  <g font-family="Inter,sans-serif" font-size="94" letter-spacing="-4">
+    <text x="151" y="106" font-weight="700" fill="#1b2b3c">CADD</text>
+    <text x="423" y="106" font-weight="500" fill="#008582">Labs</text>
+  </g>
+</svg>

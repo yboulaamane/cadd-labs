@@ -1,7 +1,9 @@
-<h1><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
-  <img src="assets/logo.png" alt="CADD Labs" width="300">
-</picture></h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+    <img src="assets/logo.png" alt="CADD Labs" width="248">
+  </picture>
+</p>
 
 Hands-on Jupyter notebooks for computer-aided drug design (CADD): cheminformatics, machine learning, molecular modeling and simulation.
 
@@ -33,6 +35,17 @@ pip install -r requirements-smoke.txt jupyterlab
 jupyter lab
 ```
 
-Research workflows may require prepared public or private inputs in `data/`, GPU tools, or specialized MD and docking environments. Some teaching demos use synthetic data. See [data, dependencies and credits](DATA_AND_CREDITS.md) and the [data-retention checklist](MIGRATION.md) before retiring older copies.
+Research workflows may require prepared public or private inputs in `data/`, GPU tools, or specialized MD and docking environments. Some teaching demos use synthetic data.
 
 Run `python tests/smoke_test.py` to validate the lightweight workflows.
+
+<details>
+<summary>Sources and credits</summary>
+
+- [ChEMBL](https://www.ebi.ac.uk/chembl/) data uses [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- PCA and t-SNE: adapted from Pat Walters' [visualizing chemical space notebook](https://github.com/PatWalters/workshop/blob/master/predictive_models/2_visualizing_chemical_space.ipynb).
+- Docking: [AutoDock Vina](https://vina.scripps.edu/) and [Meeko](https://github.com/forlilab/Meeko). Interactions: [ProLIF](https://prolif.readthedocs.io/). ADMET: [ADMET-AI](https://github.com/swansonk14/admet_ai).
+- GROMACS: Justin Lemkul's [lysozyme in water tutorial](http://www.mdtutorials.com/gmx/lysozyme/index.html).
+- ROC: scikit-learn's [ROC Curve with Visualization API example](https://scikit-learn.org/stable/auto_examples/miscellaneous/plot_roc_curve_visualization_api.html) (BSD 3-Clause, copyright the scikit-learn developers).
+
+</details>
